@@ -291,7 +291,7 @@ object Names {
     fun mp3Name(sourceName: String): String {
         var base = sourceName.substringAfterLast('/').substringAfterLast('\\')
         val dot = base.lastIndexOf('.')
-        if (dot > 0) base = base.substring(0, dot)
+        if (dot >= 0) base = base.substring(0, dot)
         base = base.replace(Regex("[\\\\/:*?\"<>|\\u0000-\\u001F]"), "_").trim().trim('.')
         if (base.isEmpty()) base = "audio"
         if (base.length > 100) base = base.substring(0, 100).trim()
