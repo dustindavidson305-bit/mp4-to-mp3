@@ -63,7 +63,8 @@ class Mp3Test {
     fun filenameSanitizing() {
         assertEquals("My Video.mp3", Names.mp3Name("My Video!.MP4".replace("!", "")))
         assertEquals("clip.mp3", Names.mp3Name("clip.mkv"))
-        assertEquals("a_b_c.mp3", Names.mp3Name("a/b:c.mp4"))
+        assertEquals("b_c.mp3", Names.mp3Name("a/b:c.mp4"))
+        assertEquals("a_b.mp3", Names.mp3Name("a:b.mp4"))
         assertEquals("audio.mp3", Names.mp3Name(".mp4"))
         assertEquals("noext.mp3", Names.mp3Name("noext"))
         assertEquals("song.mp3", Names.mp3Name("/storage/emulated/0/Download/song.webm"))
