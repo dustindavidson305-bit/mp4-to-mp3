@@ -1,0 +1,5 @@
+MP3 encoding uses jump3r 1.0.5 (de.sciss:jump3r), a pure-Java port of
+LAME 3.98.4 by Ken Handel / Hanns Holger Rutz, vendored under
+app/src/main/java/de/sciss/jump3r/ (mp3 + mpg packages; the CLI Main and
+decoder entry point were omitted). jump3r/LAME are licensed under the
+GNU Lesser General Public License v2.1 — full text in LICENSE-jump3r.txt.
